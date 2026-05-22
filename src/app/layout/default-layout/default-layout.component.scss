@@ -17,7 +17,13 @@
   //  scrollbar-color: var(--cui-gray-500, #444) transparent;
   //}
 }
-
+c-sidebar {
+  margin-top: 700px;
+}
+.breadcrum-color {
+  border: 1px solid gray;
+  padding: 10px;
+}
 // ng-scrollbar css variables
 //.cui-scrollbar {
 //  --scrollbar-border-radius: 7px;

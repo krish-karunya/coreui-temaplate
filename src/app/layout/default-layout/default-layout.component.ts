@@ -1,7 +1,8 @@
 import { Component } from '@angular/core';
 import { RouterLink, RouterOutlet } from '@angular/router';
 import { NgScrollbar } from 'ngx-scrollbar';
-
+import { BreadcrumbComponent, BreadcrumbItemComponent } from '@coreui/angular';
+import { BreadcrumbRouterComponent } from '@coreui/angular';
 import { IconDirective } from '@coreui/icons-angular';
 import {
   ContainerComponent,
@@ -12,7 +13,7 @@ import {
   SidebarHeaderComponent,
   SidebarNavComponent,
   SidebarToggleDirective,
-  SidebarTogglerDirective
+  SidebarTogglerDirective,
 } from '@coreui/angular';
 
 import { DefaultFooterComponent, DefaultHeaderComponent } from './';
@@ -44,8 +45,11 @@ function isOverflown(element: HTMLElement) {
     NgScrollbar,
     RouterOutlet,
     RouterLink,
-    ShadowOnScrollDirective
-  ]
+    ShadowOnScrollDirective,
+    BreadcrumbComponent,
+    BreadcrumbItemComponent,
+    BreadcrumbRouterComponent,
+  ],
 })
 export class DefaultLayoutComponent {
   public navItems = [...navItems];
